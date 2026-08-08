@@ -1,0 +1,150 @@
+{
+  "voice": "en-GB-SoniaNeural",
+  "rate": "-10%",
+  "chapters": [
+    {
+      "id": "animals",
+      "title": "Green Hills",
+      "theme": "Animals",
+      "monster": "Purroar",
+      "monsterColor": "#f97316",
+      "scene": "meadow",
+      "words": [
+        {"w": "cat", "ex": "The cat is small."},
+        {"w": "dog", "ex": "The dog runs fast."},
+        {"w": "bird", "ex": "The bird can fly."},
+        {"w": "fish", "ex": "The fish swims in the sea."},
+        {"w": "horse", "ex": "The horse is big."},
+        {"w": "mouse", "ex": "The mouse is tiny."},
+        {"w": "rabbit", "ex": "The rabbit likes carrots."},
+        {"w": "duck", "ex": "The duck is on the water."}
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Food Market",
+      "theme": "Food and Drink",
+      "monster": "Snackat",
+      "monsterColor": "#ec4899",
+      "scene": "market",
+      "words": [
+        {"w": "apple", "ex": "I eat an apple."},
+        {"w": "bread", "ex": "The bread is fresh."},
+        {"w": "milk", "ex": "I drink milk."},
+        {"w": "egg", "ex": "The egg is white."},
+        {"w": "cheese", "ex": "I like cheese."},
+        {"w": "banana", "ex": "The banana is yellow."},
+        {"w": "water", "ex": "I drink water."},
+        {"w": "cake", "ex": "The cake is sweet."}
+      ]
+    },
+    {
+      "id": "colours",
+      "title": "Colour Cave",
+      "theme": "Colours",
+      "monster": "Rainbowt",
+      "monsterColor": "#8b5cf6",
+      "scene": "cave",
+      "words": [
+        {"w": "red", "ex": "The apple is red."},
+        {"w": "blue", "ex": "The sky is blue."},
+        {"w": "green", "ex": "The grass is green."},
+        {"w": "yellow", "ex": "The sun is yellow."},
+        {"w": "black", "ex": "The cat is black."},
+        {"w": "white", "ex": "The snow is white."},
+        {"w": "pink", "ex": "The flower is pink."},
+        {"w": "orange", "ex": "The orange is orange."}
+      ]
+    },
+    {
+      "id": "numbers",
+      "title": "Number Tower",
+      "theme": "Numbers",
+      "monster": "Countwing",
+      "monsterColor": "#3b82f6",
+      "scene": "tower",
+      "words": [
+        {"w": "one", "ex": "I have one book."},
+        {"w": "two", "ex": "I see two cats."},
+        {"w": "three", "ex": "There are three birds."},
+        {"w": "four", "ex": "The car has four wheels."},
+        {"w": "five", "ex": "I have five fingers."},
+        {"w": "six", "ex": "The spider has six legs."},
+        {"w": "seven", "ex": "There are seven days."},
+        {"w": "eight", "ex": "I can count to eight."}
+      ]
+    },
+    {
+      "id": "family",
+      "title": "Family House",
+      "theme": "Family",
+      "monster": "Huggle",
+      "monsterColor": "#a16207",
+      "scene": "house",
+      "words": [
+        {"w": "mum", "ex": "My mum is kind."},
+        {"w": "dad", "ex": "My dad is tall."},
+        {"w": "sister", "ex": "My sister is little."},
+        {"w": "brother", "ex": "My brother plays football."},
+        {"w": "baby", "ex": "The baby is sleeping."},
+        {"w": "grandpa", "ex": "My grandpa is old."},
+        {"w": "grandma", "ex": "My grandma cooks well."},
+        {"w": "family", "ex": "I love my family."}
+      ]
+    },
+    {
+      "id": "school",
+      "title": "School Yard",
+      "theme": "School",
+      "monster": "Bookwyrm",
+      "monsterColor": "#22c55e",
+      "scene": "school",
+      "words": [
+        {"w": "book", "ex": "I read a book."},
+        {"w": "pen", "ex": "I write with a pen."},
+        {"w": "pencil", "ex": "The pencil is sharp."},
+        {"w": "bag", "ex": "My bag is heavy."},
+        {"w": "desk", "ex": "The desk is clean."},
+        {"w": "teacher", "ex": "The teacher is nice."},
+        {"w": "ruler", "ex": "The ruler is long."},
+        {"w": "school", "ex": "I go to school."}
+      ]
+    },
+    {
+      "id": "clothes",
+      "title": "Clothes Shop",
+      "theme": "Clothes",
+      "monster": "Glovesaur",
+      "monsterColor": "#a855f7",
+      "scene": "shop",
+      "words": [
+        {"w": "hat", "ex": "I wear a hat."},
+        {"w": "shoe", "ex": "My shoe is blue."},
+        {"w": "coat", "ex": "The coat is warm."},
+        {"w": "dress", "ex": "She wears a dress."},
+        {"w": "sock", "ex": "The sock is on the floor."},
+        {"w": "shirt", "ex": "His shirt is white."},
+        {"w": "trousers", "ex": "My trousers are black."},
+        {"w": "jumper", "ex": "The jumper is soft."}
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "Weather Peak",
+      "theme": "Weather",
+      "monster": "Sunspark",
+      "monsterColor": "#facc15",
+      "scene": "peak",
+      "words": [
+        {"w": "sun", "ex": "The sun is hot."},
+        {"w": "rain", "ex": "The rain is cold."},
+        {"w": "snow", "ex": "The snow is white."},
+        {"w": "wind", "ex": "The wind is strong."},
+        {"w": "cloud", "ex": "The cloud is grey."},
+        {"w": "hot", "ex": "Today is hot."},
+        {"w": "cold", "ex": "The water is cold."},
+        {"w": "sky", "ex": "The sky is blue."}
+      ]
+    }
+  ]
+}

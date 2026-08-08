@@ -1,0 +1,7 @@
+verify.py
+_check.py
+generate_audio.py
+tile_catalog.py
+make_icons.py
+*.zip
+__pycache__/
